@@ -1,3 +1,15 @@
+---
+title: 獣害検出AI デモ
+emoji: 🦌
+colorFrom: green
+colorTo: blue
+sdk: streamlit
+sdk_version: "1.28.0"
+app_file: app.py
+pinned: false
+license: mit
+---
+
 # 獣害検出AI デモ
 
 トレイルカメラ映像から野生動物（イノシシ・シカ・クマ等）を自動検出するAIデモアプリケーション。
